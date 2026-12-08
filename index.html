@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Child Care — IoT Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Smart Child Care Monitor</h1>
+      <p>IoT-Based Child Room & Hazard Alert System</p>
+    </div>
+    <span id="conn-badge" class="badge offline">Connecting...</span>
+  </header>
+
+  <main>
+    <section id="alert-banner" class="alert-normal">
+      <strong>System Status:</strong> <span id="system-status">Waiting for ESP32...</span>
+      <small id="last-updated"></small>
+    </section>
+
+    <h2>Room Environment & Activity</h2>
+    <div class="grid">
+      <div class="card"><h3>Temperature</h3><p class="val" id="temp">-- °C</p></div>
+      <div class="card"><h3>Humidity</h3><p class="val" id="hum">-- %</p></div>
+      <div class="card"><h3>Motion (PIR)</h3><p class="val" id="motion">--</p></div>
+      <div class="card"><h3>Door State</h3><p class="val" id="door">--</p></div>
+      <div class="card"><h3>Sound Level</h3><p class="val" id="sound">--</p></div>
+      <div class="card"><h3>Vibration</h3><p class="val" id="vib">--</p></div>
+      <div class="card"><h3>Path Obstacle</h3><p class="val" id="dist">-- cm</p></div>
+    </div>
+
+    <h2>Hazard Zone Monitoring</h2>
+    <div class="grid zones">
+      <div class="card zone-card" id="zone-kitchen"><h3>Kitchen Zone</h3><p class="val" id="kitchen-val">Safe</p></div>
+      <div class="card zone-card" id="zone-chem"><h3>Chemical Zone</h3><p class="val" id="chem-val">Safe</p></div>
+      <div class="card zone-card" id="zone-wash"><h3>Washroom Zone</h3><p class="val" id="wash-val">Dry</p></div>
+    </div>
+
+    <h2>Recent Event Log</h2>
+    <ul id="event-log" class="log-list"></ul>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
