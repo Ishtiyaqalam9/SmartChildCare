@@ -80,7 +80,7 @@ async function poll(id){
 
 function start(){
   clearTimeout(timer);run++;d={};live=false;
-  render(cfg.token?'Connect hocche…');
+  render(cfg.token?'Connect hocche…':'');
   if(cfg.token) poll(run);
 }
 
