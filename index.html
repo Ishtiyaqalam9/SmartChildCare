@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmartChild Safety</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><h1>SmartChild Safety</h1><button id="gear">Settings</button></header>
+<div id="banner" role="status"><strong id="title"></strong><span id="sub"></span></div>
+<div id="sections"></div>
+</main>
+<dialog id="dlg">
+  <h2>Blynk connection</h2>
+  <label>Server<select id="server"><option>blynk.cloud</option><option>sgp1.blynk.cloud</option><option>blr1.blynk.cloud</option><option>fra1.blynk.cloud</option><option>lon1.blynk.cloud</option><option>ny3.blynk.cloud</option></select></label>
+  <label>Device Auth Token<input id="token" type="password" autocomplete="off"></label>
+  <label>Update interval (second)<input id="sec" type="number" min="2"></label>
+  <button id="go">Save and connect</button> <button id="close">Close</button>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
