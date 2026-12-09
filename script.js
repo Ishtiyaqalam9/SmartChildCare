@@ -53,7 +53,7 @@ function render(problem){
   const warn=[is('v5',1)&&'Baby kadche',is('v17',1)&&'Pani detect hoyeche',(is('v7',1)||is('v6',1))&&'Alert ache'].filter(Boolean);
   if(is('v9',1)||is('v6',2)) banner('danger','Emergency',note);
   else if(warn.length) banner('warn',warn.join(', '),note);
-  else if(p) banner('','Live Data',p);
+  else if(p) banner('','Live Data ',p);
   else if(is('v6',0)&&is('v7',0)&&is('v9',0)) banner('ok','Shob thik ache',note);
   else banner('','Status data nei',note);
 }
@@ -80,7 +80,7 @@ async function poll(id){
 
 function start(){
   clearTimeout(timer);run++;d={};live=false;
-  render(cfg.token?'Connect hocche…':'');
+  render(cfg.token?'Connect hocche…':'Connect The Blynk from Settings.');
   if(cfg.token) poll(run);
 }
 
