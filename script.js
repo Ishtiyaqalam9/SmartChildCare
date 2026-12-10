@@ -80,7 +80,7 @@ async function poll(id){
 
 function start(){
   clearTimeout(timer);run++;d={};live=false;
-  render(cfg.token?'Connect hocche…':'Connect The Blynk from Settings.');
+  render(cfg.token?'Connect hocche…':'Blynk.Cloud.');
   if(cfg.token) poll(run);
 }
 
